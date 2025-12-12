@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khám Phá Đảo Ngọc Phú Quốc - Thiên Đường Du Lịch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #343a40;
+            line-height: 1.6;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+        
+        .hero-banner {
+            height: 400px;
+            background: url('phuquoc_background.jpg') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        .hero-banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 1;
+        }
+        .hero-content {
+            z-index: 2;
+        }
+        .hero-content h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+        .hero-content p {
+            font-size: 1.2em;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+        }
+
+        nav {
+            background-color: #007bff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            display: block;
+            transition: background-color 0.3s, color 0.3s;
+            font-weight: 500;
+        }
+        .nav-links a:hover {
+            background-color: #0056b3;
+        }
+        
+        .section-title {
+            text-align: center;
+            color: #007bff;
+            font-size: 2em;
+            margin: 40px 0 20px 0;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background: #ffc107;
+            margin: 5px auto 0;
+        }
+        
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+        .card-img {
+            height: 200px;
+            background-color: #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6c757d;
+            font-weight: bold;
+        }
+        .card-content {
+            padding: 20px;
+        }
+        .card-content h3 {
+            color: #dc3545;
+            margin-top: 0;
+        }
+        
+        footer {
+            background-color: #343a40;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2em;
+            }
+            .nav-links {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .nav-links a {
+                text-align: center;
+                border-top: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            .card-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero-banner" style="background-image: url('hinh1.png');">
+        <div class="hero-content">
+            <h1>CHÀO MỪNG ĐẾN VỚI PHÚ QUỐC</h1>
+            <p>Khám phá Đảo Ngọc với những bãi biển đẹp nhất hành tinh</p>
+        </div>
+    </div>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="#gioithieu">Giới Thiệu</a></li>
+            <li><a href="#diemden">Điểm Đến</a></li>
+            <li><a href="#amthuc">Ẩm Thực</a></li>
+            <li><a href="#datlich">Đặt Lịch</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <section id="gioithieu">
+            <h2 class="section-title">✨ Tổng Quan Về Đảo Ngọc</h2>
+            <p>Phú Quốc là hòn đảo lớn nhất Việt Nam, được ví như viên ngọc quý giữa lòng đại dương. Nơi đây không chỉ có những khu nghỉ dưỡng sang trọng mà còn sở hữu hệ sinh thái đa dạng, từ rừng nguyên sinh đến những rạn san hô tuyệt đẹp.</p>
+            <p>Mùa khô từ tháng 11 đến tháng 4 là thời điểm lý tưởng nhất để ghé thăm, khi thời tiết nắng đẹp, biển lặng và trong xanh.</p>
+        </section>
+
+        <section id="diemden">
+            <h2 class="section-title">🏝️ Địa Điểm Khám Phá Hàng Đầu</h2>
+            <div class="card-grid">
+                
+                <div class="card">
+                    <div class="card-img" style="background-image: url('bai-sao-phu-quoc.png'); background-size: cover;">
+                    </div>
+                    <div class="card-content">
+                        <h3>Bãi Sao</h3>
+                        <p>Bãi biển với cát trắng mịn như kem và nước biển màu ngọc bích. Đây là nơi lý tưởng cho các hoạt động tắm biển và chèo thuyền kayak.</p>
+                        <a href="#" style="color: #007bff; text-decoration: none; font-weight: bold;"><a href="bai-sao.html" style="color: #007bff; text-decoration: none; font-weight: bold;">Xem Chi Tiết »</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img" style="background-image: url('cap\ treo\ hon\ thom.png'); background-size: cover;">
+                    </div>
+                    <div class="card-content">
+                        <h3>Cáp Treo Hòn Thơm</h3>
+                        <p>Trải nghiệm cáp treo vượt biển dài nhất thế giới, ngắm nhìn toàn cảnh quần đảo từ trên cao và khám phá công viên chủ đề Sun World.</p>
+                        <a href="#" style="color: #007bff; text-decoration: none; font-weight: bold;"><a href="cap-treo.html" style="color: #007bff; text-decoration: none; font-weight: bold;">Xem Chi Tiết »</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img" style="background-image: url('cho-dem-dinh-cau.png'); background-size: cover;">
+                    </div>
+                    <div class="card-content">
+                        <h3>Chợ Đêm Dinh Cậu</h3>
+                        <p>Thiên đường ẩm thực với vô số món hải sản tươi sống và đặc sản địa phương như Gỏi Cá Trích, Kem Cuộn, và rượu Sim.</p>
+                        <a href="#" style="color: #007bff; text-decoration: none; font-weight: bold;"><a href="cho-dinh-cau.html" style="color: #007bff; text-decoration: none; font-weight: bold;">Xem Chi Tiết »</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="amthuc">
+            <h2 class="section-title">🍽️ Khám Phá Ẩm Thực</h2>
+            <p>Ẩm thực Phú Quốc là sự kết hợp hoàn hảo của hương vị biển và núi rừng:</p>
+            <ul>
+                <li>Bún Quậy Kiến Xây: Nước dùng nóng hổi, chả cá, chả tôm tươi rói được 'quậy' đều khi phục vụ.</li>
+                <li>Nước Mắm Phú Quốc: Đặc sản trứ danh, bạn có thể tham quan các nhà thùng để tìm hiểu quy trình sản xuất.</li>
+                <li>Hải sản nướng mọi: Tận hưởng ghẹ Hàm Ninh, ốc hương, nhum biển tại các quán ven biển.</li>
+            </ul>
+        </section>
+
+        <section id="datlich">
+            <h2 class="section-title">✉️ Đặt Lịch & Tư Vấn Tour</h2>
+            <form style="background: #e9ecef; padding: 20px; border-radius: 8px;">
+                <label for="name" style="display: block; margin-bottom: 5px; font-weight: bold;">Họ và Tên:</label>
+                <input type="text" id="name" style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ced4da; border-radius: 4px;">
+
+                <label for="email" style="display: block; margin-bottom: 5px; font-weight: bold;">Email:</label>
+                <input type="email" id="email" style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ced4da; border-radius: 4px;">
+
+                <label for="message" style="display: block; margin-bottom: 5px; font-weight: bold;">Nội dung tư vấn:</label>
+                <textarea id="message" rows="4" style="width: 100%; padding: 10px; margin-bottom: 20px; border: 1px solid #ced4da; border-radius: 4px;"></textarea>
+
+                <button type="submit" style="background-color: #28a745; color: white; padding: 12px 20px; border: none; border-radius: 5px; cursor: pointer; font-size: 1em;">Gửi Yêu Cầu Tư Vấn</button>
+            </form>
+        </section>
+
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Phu Quoc Discovery. Hotline: 1900 xxxx. | Chính sách bảo mật | Điều khoản sử dụng</p>
+        </div>
+    </footer>
+<section id="dangnhap">
+    <h2 class="section-title">🔐 Đăng Nhập</h2>
+    <form style="background: #e9ecef; padding: 20px; border-radius: 8px; max-width: 500px; margin: auto;">
+        <label>Email:</label>
+        <input type="email" style="width: 100%; padding: 10px; margin-bottom: 15px;">
+
+        <label>Mật khẩu:</label>
+        <input type="password" style="width: 100%; padding: 10px; margin-bottom: 20px;">
+
+        <button type="submit" style="background:#007bff; color:white; padding:12px 20px; border:none; border-radius:5px; cursor:pointer;">
+            Đăng Nhập
+        </button>
+    </form>
+</section>
+
+<section id="dangky">
+    <h2 class="section-title">📝 Đăng Ký Tài Khoản</h2>
+    <form style="background: #e9ecef; padding: 20px; border-radius: 8px; max-width: 500px; margin: auto;">
+        <label>Họ tên:</label>
+        <input type="text" style="width:100%; padding:10px; margin-bottom:15px;">
+
+        <label>Email:</label>
+        <input type="email" style="width:100%; padding:10px; margin-bottom:15px;">
+
+        <label>Mật khẩu:</label>
+        <input type="password" style="width:100%; padding:10px; margin-bottom:20px;">
+
+        <button type="submit" style="background:#28a745; color:white; padding:12px 20px; border:none; border-radius:5px; cursor:pointer;">
+            Tạo Tài Khoản
+        </button>
+    </form>
+</section>
+</body>
+</html>
